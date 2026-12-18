@@ -31,7 +31,7 @@
 
 ## Установка и запуск (готовая сборка)
 
-1. Перейдите в раздел **[Releases](https://github.com/PSHILIA/C2NB/releases)** и скачайте актуальный ZIP-архив.
+1. Cкачайте актуальный **[ZIP-архив]([https://github.com/PSHILIA/C2NB/blob/main/Code2NeuroBundle.zip])** и .
 2. Распакуйте архив в любую удобную папку. Убедитесь, что рядом с `Code2NeuroBundle.exe` находятся файлы:
    * `WebView2Loader.dll` — для встроенного просмотрщика диаграмм Mermaid;
    * `mermaid.min.js` — для офлайн-отрисовки графов.
